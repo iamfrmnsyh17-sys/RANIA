@@ -1577,8 +1577,50 @@
         opacity: 0.7;
       }
     }
+.page > * {
+      flex-shrink: 0;
+    }
 
     @media (max-width: 860px) {
+      .page {
+        justify-content: flex-start;
+        padding: 76px 20px 110px;
+      }
+      #page-0 {
+        justify-content: center;
+      }
+      .card-stage {
+        flex-direction: column;
+        flex-wrap: nowrap;
+        min-height: auto;
+        height: auto;
+        gap: 34px;
+        margin-top: 10px;
+      }
+      .open-envelope-box {
+        order: -1;
+        margin-top: 20px;
+      }
+      .intro-left {
+        height: 270px;
+      }
+      .photostrip {
+        width: min(300px, 86vw);
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 6px;
+        padding: 12px 8px 10px;
+        transform: rotate(2deg);
+      }
+      .photostrip-footer {
+        grid-column: 1 / -1;
+      }
+      .cta-btn {
+        position: relative;
+        z-index: 30;
+        margin-top: 28px;
+        margin-bottom: 24px;
+      }
       .menu-grid {
         grid-template-columns: repeat(2, minmax(138px, 175px));
         gap: 16px;
@@ -1602,16 +1644,6 @@
       }
       .moment-photo-box {
         transform: rotate(2deg);
-      }
-      .page {
-        justify-content: flex-start;
-        padding-top: 76px;
-      }
-      #page-0, #page-2, #page-6 {
-        justify-content: center;
-      }
-      .photostrip {
-        transform: rotate(5deg);
       }
       .corner-ornament {
         width: 56px;
@@ -2041,9 +2073,9 @@
         ],
         moment: "assets/moment.jpeg",
         playlist: [
-          "assets/playlist1.jpg",
-          "assets/playlist2.jpg",
-          "assets/playlist3.jpg"
+          "assets/playlist1.jpeg",
+          "assets/playlist2.jpeg",
+          "assets/playlist3.jpeg"
         ]
       }
     };
